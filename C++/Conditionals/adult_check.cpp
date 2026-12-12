@@ -1,3 +1,4 @@
+// add an script that checks if the user is an adult
 #include <iostream>
 #include <vector>
 typedef std::string texto;
