@@ -1,7 +1,7 @@
 // add script to calculate hypotenuse from user-provided legs
 #include <iostream>
 #include <cmath>
-main() {
+int main() {
     int a;
     int b;
     std::cout << "ingrese el cateto a: ";
